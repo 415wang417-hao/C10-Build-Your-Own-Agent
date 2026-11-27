@@ -1,0 +1,41 @@
+{"skill": "paper-triage", "date": "2026-11-09", "time": "23:10", "outcome": "ok", "note": "综述分诊 30 篇 → 18 篇入选", "gain": "节省约 6 小时", "auto": false}
+{"skill": "paper-triage", "date": "2026-11-12", "time": "20:30", "outcome": "ok", "note": "开题报告方法章，12 张卡片直接用", "gain": "引用率 8/12", "auto": false}
+{"skill": "paper-triage", "date": "2026-11-15", "time": "19:00", "outcome": "ok", "note": "会议论文 6 篇速读", "gain": "40 分钟", "auto": false}
+{"skill": "paper-triage", "date": "2026-11-19", "time": "21:20", "outcome": "partial", "note": "教育心理学跨领域论文，术语不熟第二遍超时", "gain": "ΔR 0.35", "auto": false}
+{"skill": "paper-triage", "date": "2026-11-22", "time": "22:10", "outcome": "ok", "note": "v1.2 后首用：卡片带“回答了什么”", "gain": "引用率 10/12", "auto": false}
+{"skill": "paper-triage", "date": "2026-11-25", "time": "20:40", "outcome": "ok", "note": "帮同学分诊 15 篇课程文献", "gain": "1 小时", "auto": false}
+{"skill": "research-scanner", "date": "2026-11-10", "time": "19:05", "outcome": "ok", "note": "AI 学习工具 11 家对比表", "gain": "6h → 4.5h", "auto": false}
+{"skill": "research-scanner", "date": "2026-11-11", "time": "14:20", "outcome": "partial", "note": "中文检索漏掉英文圈产品", "gain": "ΔR 0.31", "auto": false}
+{"skill": "research-scanner", "date": "2026-11-16", "time": "16:00", "outcome": "ok", "note": "本地检索方案 3 选 1", "gain": "2 小时出结论", "auto": false}
+{"skill": "research-scanner", "date": "2026-11-19", "time": "10:30", "outcome": "ok", "note": "实习岗方向调研 6 家", "gain": "被学长直接采用", "auto": false}
+{"skill": "research-scanner", "date": "2026-11-24", "time": "15:40", "outcome": "ok", "note": "v1.3 后首用：结论带反转条件", "gain": "结论被采纳", "auto": false}
+{"skill": "debug-workflow", "date": "2026-11-12", "time": "11:10", "outcome": "partial", "note": "线上 500，连续改 4 处才修好", "gain": "ΔR 0.58", "auto": false}
+{"skill": "debug-workflow", "date": "2026-11-13", "time": "10:15", "outcome": "ok", "note": "v1.1 后首用：同类问题", "gain": "95 → 35 分钟", "auto": false}
+{"skill": "debug-workflow", "date": "2026-11-15", "time": "09:40", "outcome": "ok", "note": "本地 import 失败（依赖缺失）", "gain": "12 分钟", "auto": false}
+{"skill": "debug-workflow", "date": "2026-11-18", "time": "20:50", "outcome": "ok", "note": "CSS 错位：二分命中“最近改动”", "gain": "20 分钟", "auto": false}
+{"skill": "debug-workflow", "date": "2026-11-21", "time": "15:30", "outcome": "partial", "note": "缓存导致的假 bug，代码二分白费 40 分钟", "gain": "ΔR 0.45", "auto": false}
+{"skill": "debug-workflow", "date": "2026-11-23", "time": "18:10", "outcome": "ok", "note": "Git 冲突恢复", "gain": "8 分钟", "auto": false}
+{"skill": "debug-workflow", "date": "2026-11-26", "time": "11:25", "outcome": "ok", "note": "Excel 导出乱码（编码问题）", "gain": "15 分钟", "auto": false}
+{"skill": "debug-workflow", "date": "2026-11-27", "time": "16:40", "outcome": "ok", "note": "brain.py 回写把 L1 标题行切坏", "gain": "6 分钟", "auto": false}
+{"skill": "debug-workflow", "date": "2026-11-27", "time": "17:05", "outcome": "ok", "note": "cp936 中文乱码第 3 次 → 写进 Step 0", "gain": "0 分钟（提前拦住）", "auto": false}
+{"skill": "prd-slicer", "date": "2026-11-14", "time": "16:30", "outcome": "fail", "note": "首次评审 8 条过 4 条", "gain": "ΔR 0.44", "auto": false}
+{"skill": "prd-slicer", "date": "2026-11-15", "time": "09:20", "outcome": "ok", "note": "补“不做什么”清单后救回 1 条", "gain": "+1 条通过", "auto": false}
+{"skill": "prd-slicer", "date": "2026-11-22", "time": "14:00", "outcome": "ok", "note": "社团活动需求切片", "gain": "范围收敛到 1 周", "auto": false}
+{"skill": "prd-slicer", "date": "2026-11-26", "time": "10:40", "outcome": "ok", "note": "第二次评审 6 条过 5 条", "gain": "通过率 0.83", "auto": false}
+{"skill": "weekly-planning", "date": "2026-11-17", "time": "21:40", "outcome": "partial", "note": "首次：52 小时任务 / 45 小时可用", "gain": "完成率 0.55", "auto": false}
+{"skill": "weekly-planning", "date": "2026-11-18", "time": "22:00", "outcome": "ok", "note": "v1.1 容量法：只排 30 小时", "gain": "完成率 0.78", "auto": false}
+{"skill": "weekly-planning", "date": "2026-11-19", "time": "12:30", "outcome": "ok", "note": "周三检查点触发，砍掉 1 件", "gain": "避免继续滑", "auto": false}
+{"skill": "weekly-planning", "date": "2026-11-20", "time": "08:30", "outcome": "ok", "note": "答辩周：计划与准备叠加", "gain": "未崩", "auto": false}
+{"skill": "weekly-planning", "date": "2026-11-22", "time": "21:00", "outcome": "ok", "note": "只排 3 件大事", "gain": "完成率 0.80", "auto": false}
+{"skill": "weekly-planning", "date": "2026-11-24", "time": "22:20", "outcome": "ok", "note": "v1.2 继承 ≤2 项", "gain": "清单 19 → 6 项", "auto": false}
+{"skill": "weekly-planning", "date": "2026-11-27", "time": "18:00", "outcome": "ok", "note": "本周：C10 + 2 门课作业", "gain": "容量 26 小时", "auto": false}
+{"skill": "aar-generator", "date": "2026-11-23", "time": "22:45", "outcome": "fail", "note": "首次复盘 800 字，无一条可执行", "gain": "ΔR 0.67", "auto": false}
+{"skill": "aar-generator", "date": "2026-11-23", "time": "23:20", "outcome": "ok", "note": "重写：只留一条规则并派发", "gain": "+1 行为改变", "auto": false}
+{"skill": "aar-generator", "date": "2026-11-24", "time": "22:50", "outcome": "ok", "note": "周 AAR：只锁定一个最大偏差", "gain": "结论 1 条", "auto": false}
+{"skill": "aar-generator", "date": "2026-11-25", "time": "21:10", "outcome": "ok", "note": "迁移失败复盘 → 检索优先原则", "gain": "改变了系统设计", "auto": false}
+{"skill": "aar-generator", "date": "2026-11-26", "time": "21:30", "outcome": "ok", "note": "需求评审复盘", "gain": "规则 1 条", "auto": false}
+{"skill": "aar-generator", "date": "2026-11-27", "time": "18:30", "outcome": "ok", "note": "系统级 AAR 起草", "gain": "6 条洞察", "auto": false}
+{"skill": "prompt-forge", "date": "2026-11-20", "time": "16:50", "outcome": "fail", "note": "答辩稿第 1 版像说明书", "gain": "ΔR 0.58", "auto": false}
+{"skill": "prompt-forge", "date": "2026-11-21", "time": "20:10", "outcome": "ok", "note": "加读者卡 + 三不：4 轮 → 2 轮", "gain": "省 1.5 小时", "auto": false}
+{"skill": "prompt-forge", "date": "2026-11-24", "time": "19:30", "outcome": "ok", "note": "周报提示词模板", "gain": "20 → 8 分钟", "auto": false}
+{"skill": "prompt-forge", "date": "2026-11-26", "time": "16:20", "outcome": "ok", "note": "v1.2 三查拦住一篇不存在的文献", "gain": "避免一次事故", "auto": false}
